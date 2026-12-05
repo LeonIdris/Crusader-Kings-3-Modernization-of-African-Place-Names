@@ -1,2 +1,4 @@
-# CK3 mod descriptors are not AMPL source code.
+# CK3 descriptors are data, not AMPL programs.
 *.mod linguist-detectable=false
+# CK3 localization uses YAML files.
+*.yml linguist-language=YAML linguist-detectable=true
