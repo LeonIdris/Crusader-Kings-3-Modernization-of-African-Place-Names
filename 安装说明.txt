@@ -1,0 +1,20 @@
+﻿非洲地名现代化 v0.1.0
+
+安装：
+1. 解压本安装包。
+2. 按Win+R，输入shell:Personal并回车，打开你的实际“文档”文件夹。
+3. 进入Paradox Interactive\Crusader Kings III\mod；没有mod文件夹就新建。
+4. 将本包中的africa_modern_placenames文件夹和africa_modern_placenames.mod文件，一起复制到mod文件夹。
+5. 在CK3启动器的播放集中启用“非洲地名现代化（简体中文）”，然后启动游戏。
+
+安装后的结构：
+mod/
+  africa_modern_placenames.mod
+  africa_modern_placenames/
+    descriptor.mod
+    localization/simp_chinese/replace/africa_names_l_simp_chinese.yml
+
+建议加载在其他地名现代化模组之后。适配1.21.*，已在1.21.1检查。
+更新时覆盖同名文件即可；退出游戏后再更新。
+如果你已有同名本地模组，直接覆盖，无需重复创建。
+CC0许可证见LICENSE。

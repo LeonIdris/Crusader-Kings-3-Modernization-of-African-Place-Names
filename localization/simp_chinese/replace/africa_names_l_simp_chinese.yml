@@ -1,0 +1,177 @@
+﻿l_simp_chinese:
+ # Mogadishu | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=%E6%91%A9%E5%8A%A0%E8%BF%AA%E6%B2%99&pageNum=1&pageSize=10
+ d_mogadishu:0 "摩加迪沙"
+ d_mogadishu_adj:0 "摩加迪沙"
+ c_mogadishu:0 "摩加迪沙"
+ c_mogadishu_adj:0 "摩加迪沙"
+ b_mogadishu:0 "摩加迪沙"
+ # Mombasa | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=%E8%92%99%E5%B7%B4%E8%90%A8&pageNum=1&pageSize=10
+ d_mombasa:0 "蒙巴萨"
+ d_mombasa_adj:0 "蒙巴萨"
+ c_mombasa:0 "蒙巴萨"
+ c_mombasa_adj:0 "蒙巴萨"
+ b_mombasa:0 "蒙巴萨"
+ # Zanzibar | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=%E6%A1%91%E7%BB%99%E5%B7%B4%E5%B0%94&pageNum=1&pageSize=10
+ d_zanzibar:0 "桑给巴尔"
+ d_zanzibar_adj:0 "桑给巴尔"
+ c_zanzibar:0 "桑给巴尔"
+ c_zanzibar_adj:0 "桑给巴尔"
+ # Berbera | https://cs.mfa.gov.cn/zggmcg/ljmdd/fz_648564/sml_651729/jtcx_651757/
+ c_berbera:0 "柏培拉"
+ c_berbera_adj:0 "柏培拉"
+ b_berbera:0 "柏培拉"
+ # Malindi | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Malindi&pageNum=1&pageSize=10
+ b_malindi:0 "马林迪"
+ c_malindi:0 "马林迪"
+ c_malindi_adj:0 "马林迪"
+ # Hafun | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=%E5%93%88%E4%B8%B0&pageNum=1&pageSize=10
+ d_hafun:0 "哈丰"
+ d_hafun_adj:0 "哈丰"
+ # Ras Hafun | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=%E5%93%88%E4%B8%B0&pageNum=1&pageSize=10
+ b_ras_hafun:0 "哈丰角"
+ c_ras_hafun:0 "哈丰角"
+ c_ras_hafun_adj:0 "哈丰角"
+ # Zeila | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Zeila&pageNum=1&pageSize=10
+ b_zaila:0 "泽拉"
+ c_zaila:0 "泽拉"
+ c_zaila_adj:0 "泽拉"
+ d_zaila:0 "泽拉"
+ d_zaila_adj:0 "泽拉"
+ # Pemba | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Pemba&pageNum=1&pageSize=10
+ c_pemba:0 "奔巴"
+ c_pemba_adj:0 "奔巴"
+ # Baidoa | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Baidoa&pageNum=1&pageSize=10
+ b_baydhabo:0 "拜多阿"
+ c_baydhabo:0 "拜多阿"
+ c_baydhabo_adj:0 "拜多阿"
+ # Shewa | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=%E7%BB%8D%E9%98%BF&pageNum=1&pageSize=10
+ d_showa:0 "绍阿"
+ d_showa_adj:0 "绍阿"
+ c_showa:0 "绍阿"
+ c_showa_adj:0 "绍阿"
+ # Bardhere adjective | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Bardera&pageNum=1&pageSize=10
+ c_jubba_adj:0 "巴尔代雷"
+ # Safi | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Safi&pageNum=1&pageSize=10
+ b_asfi:0 "萨菲"
+ c_asfi:0 "萨菲"
+ # Tenerife | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Tenerife&pageNum=1&pageSize=10
+ b_tenerife:0 "特内里费"
+ # Gran Canaria | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Gran%20Canaria&pageNum=1&pageSize=10
+ b_grancanaria:0 "大加那利"
+ # Fuerteventura | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Fuerteventura&pageNum=1&pageSize=10
+ b_fuerteventura:0 "富埃特文图拉"
+ c_fuerteventura:0 "富埃特文图拉"
+ c_fuerteventura_adj:0 "富埃特文图拉"
+ # Lanzarote | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Lanzarote&pageNum=1&pageSize=10
+ b_lanzarote:0 "兰萨罗特"
+ # Canarias county | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Canarias&pageNum=1&pageSize=10
+ c_canarias:0 "加那利"
+ c_canarias_adj:0 "加那利"
+ # Gao duchy | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=%E5%8A%A0%E5%A5%A5&pageNum=1&pageSize=10
+ d_kawkaw:0 "加奥"
+ d_kawkaw_adj:0 "加奥"
+ # Ceuta modern aliases | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Ceuta&pageNum=1&pageSize=10
+ b_sabta:0 "休达"
+ cn_sabtah:0 "休达"
+ # Gebeit | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Gebeit&pageNum=1&pageSize=10
+ b_gebeit:0 "杰拜特"
+ # Kandi | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Kandi&pageNum=1&pageSize=10
+ b_kandi:0 "康迪"
+ # Ganale name stem | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Ganale&pageNum=1&pageSize=10
+ b_ganale:0 "格纳莱"
+ c_ganale:0 "格纳莱"
+ c_ganale_adj:0 "格纳莱"
+ # Mait | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Mait&pageNum=1&pageSize=10
+ b_mait:0 "迈特"
+ c_mait:0 "迈特"
+ c_mait_adj:0 "迈特"
+ # Malha | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Malha&pageNum=1&pageSize=10
+ b_malha:0 "马勒哈"
+ # Reggane | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Reggane&pageNum=1&pageSize=10
+ b_reggane:0 "拉甘"
+ # Singa | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Singa&pageNum=1&pageSize=10
+ b_singa:0 "辛贾"
+ # Barma title key repair | 原版00_landed_titles.txt:61025-61040；b_barma2与c_barma的所属关系；titles本地化
+ c_barma:0 "巴尔马"
+ c_barma_adj:0 "巴尔马"
+ # Casablanca | https://www.visitmorocco.com/sites/default/files/atoms/files/Casablanca%20FR.pdf
+ b_anfa:0 "卡萨布兰卡"
+ # Rabat | https://whc.unesco.org/document/169121
+ b_ribat_al-fath:0 "拉巴特"
+ # El Jadida | https://whc.unesco.org/en/list/1058
+ b_mazaghan:0 "杰迪代"
+ # Fria | https://gn.mofcom.gov.cn/zcfg/art/2007/art_93b51abd6b3e411c9c85062d7414b249.html
+ b_firiya:0 "弗里亚"
+ # Tabarka | https://cs.mfa.gov.cn/zggmcg/ljmdd/fz_648564/tns_651853/jtcx_651881/
+ b_tabarqa:0 "塔巴卡"
+ # Djerba cultural alias | 原版common/landed_titles/00_landed_titles.txt文化地名映射；基础头衔b_jerba/c_djerba
+ cn_girba:0 "杰尔巴"
+ # Cyrenaica cultural alias | 原版common/landed_titles/00_landed_titles.txt文化地名映射；基础头衔d_cyrenaica
+ cn_kyrenaika:0 "昔兰尼加"
+ cn_kyrenaika_adj:0 "昔兰尼加"
+ # Melilla cultural aliases | 原版common/landed_titles/00_landed_titles.txt文化地名映射；基础头衔b_melilla/c_melilla
+ cn_malilah:0 "梅利利亚"
+ # Sale | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=Sal%C3%A9&pageNum=1&pageSize=10
+ b_sala:0 "塞拉"
+ cn_sala:0 "塞拉"
+ # Tenes | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=T%C3%A9n%C3%A8s&pageNum=1&pageSize=10
+ b_tanas:0 "提奈斯"
+ c_tanas:0 "提奈斯"
+ c_tanas_adj:0 "提奈斯"
+ # Al Marj | https://dmfw.mca.gov.cn/foreign/getForeignList?searchValue=%E8%BF%88%E5%B0%94%E5%AD%A3&pageNum=1&pageSize=10
+ b_barqa-al-marj:0 "迈尔季"
+ c_barqa:0 "迈尔季"
+ c_barqa_adj:0 "迈尔季"
+ # Reviewed modern alias cn_icosium | https://www.getty.edu/vow/TGNFullDisplay?english=Y&subjectid=7001314
+ cn_icosium:0 "阿尔及尔"
+ # Reviewed modern alias cn_saldae | https://whc.unesco.org/en/280/?id=769
+ cn_saldae:0 "贝贾亚"
+ # Reviewed modern alias cn_tingis | https://www.getty.edu/vow/TGNFullDisplay?english=Y&subjectid=7000442
+ cn_tingis:0 "丹吉尔"
+ # Reviewed modern alias cn_rusaddir | https://www.melilla.es/melillaportal/contenedor.jsp?codMenu=157&codMenuPN=601&codMenuSN=5&contenido=2883&nivel=1400&seccion=s_fdes_d4_v1.jsp&tipo=6
+ cn_rusaddir:0 "梅利利亚"
+ # Reviewed modern alias cn_hippo | https://whc.unesco.org/fr/listesindicatives/6830
+ cn_hippo:0 "安纳巴"
+ # Begemder / Gondar modern regional name | 用户查证与命名决定（2026-12-04）：伯根德为历史地区，贡德尔为首府；优先采用现代地区通行名称。
+ b_begemdir:0 "贡德尔"
+ c_begemder:0 "贡德尔"
+ c_begemder_adj:0 "贡德尔"
+ # Ras Mkumbuu editorial transliteration | https://www.zanzibarassembly.go.tz/storage/documents/Budgets/all/1759309927.pdf
+ b_pemba_island_ras_mkumbuu:0 "姆昆布角"
+ # Satfura modern regional name | 用户明确命名决定（2026-12-04）
+ c_satfura:0 "比塞大"
+ c_satfura_adj:0 "比塞大"
+ # Hadrumetum modern alias | https://whc.unesco.org/document/153589
+ cn_hadrumetum:0 "苏塞"
+ # Recognition review cn_abdyla | 原版common/landed_titles/00_landed_titles.txt文化名称映射；docs/dynamic-names.json与docs/title-inventory.json
+ cn_abdyla:0 "休达"
+ # Recognition review cn_charax | 原版common/landed_titles/00_landed_titles.txt文化名称映射；docs/dynamic-names.json与docs/title-inventory.json
+ cn_charax:0 "塔乌尔加"
+ # Recognition review cn_guanac | 原版common/landed_titles/00_landed_titles.txt文化名称映射；docs/dynamic-names.json与docs/title-inventory.json
+ cn_guanac:0 "加那利"
+ # Recognition review cn_quinea | 原版common/landed_titles/00_landed_titles.txt文化名称映射；docs/dynamic-names.json与docs/title-inventory.json
+ cn_quinea:0 "奥兰"
+ # Recognition review cn_sufetula | 原版common/landed_titles/00_landed_titles.txt文化名称映射；docs/dynamic-names.json与docs/title-inventory.json
+ cn_sufetula:0 "杰里德"
+ # Recognition review cn_syrtis | 原版common/landed_titles/00_landed_titles.txt文化名称映射；docs/dynamic-names.json与docs/title-inventory.json
+ cn_syrtis:0 "苏尔特"
+ # Recognition review cn_tabrua | 原版common/landed_titles/00_landed_titles.txt文化名称映射；docs/dynamic-names.json与docs/title-inventory.json
+ cn_tabrua:0 "斯法克斯"
+ # Recognition review cn_zama | 原版common/landed_titles/00_landed_titles.txt文化名称映射；docs/dynamic-names.json与docs/title-inventory.json
+ cn_zama:0 "凯鲁万"
+ # Recognition review c_tahert | https://www.m-culture.gov.dz/images/DCRPC/LBCP_PDF/14-Tiaret.pdf
+ c_tahert:0 "提亚雷特"
+ c_tahert_adj:0 "提亚雷特"
+ d_tahert:0 "提亚雷特"
+ d_tahert_adj:0 "提亚雷特"
+ k_tahert:0 "提亚雷特"
+ k_tahert_adj:0 "提亚雷特"
+ # Recognition review c_tamasna | 原版头衔层级：c_tamasna及b_anfa；已批准安法城市现代名称卡萨布兰卡
+ c_tamasna:0 "卡萨布兰卡"
+ c_tamasna_adj:0 "卡萨布兰卡"
+ # Recognition review cn_iol | 原版common/landed_titles/00_landed_titles.txt文化名称映射；docs/dynamic-names.json与docs/title-inventory.json
+ cn_iol:0 "提奈斯"
+ # Recognition review cn_thabraca | 原版common/landed_titles/00_landed_titles.txt文化名称映射；docs/dynamic-names.json与docs/title-inventory.json
+ cn_thabraca:0 "比塞大"
+ # Siga game target display normalization | 用户明确采用决定（2026-12-04）；原版文化键cn_siga映射b_hunyan及c_hunyan
+ cn_siga:0 "胡尼延"
