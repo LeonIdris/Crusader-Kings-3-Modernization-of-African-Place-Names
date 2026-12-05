@@ -1,0 +1,2 @@
+# CK3 mod descriptors are not AMPL source code.
+*.mod linguist-detectable=false
