@@ -41,4 +41,4 @@ africa_modern_placenames.mod
 
 ## 许可协议
 
-[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+本项目后续新增且由 LeonIdris 有权授权的原创内容采用 [MIT](LICENSE)。已按 [CC0 1.0](LICENSES/CC0-1.0.txt) 发布的内容仍可按 CC0 使用。游戏原有内容及第三方素材不在 MIT 授权范围内。
